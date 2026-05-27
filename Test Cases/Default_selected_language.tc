@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test Case - Verify the Selected language &#xd;
+Given that a user is on the AfriLexon page&#xd;
+Verify that the &quot;Current: Language&quot; matches the selected language on the language dropdown filter section</description>
+   <name>Default_selected_language</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>949eb220-6dba-4413-a31b-87ae5465bb5d</testCaseGuid>
+</TestCaseEntity>

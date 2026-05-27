@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>CurrentSeSothoNative</name>
+   <tag></tag>
+   <elementGuidId>92da5a41-98c4-40de-9088-8d86756ecf51</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.mt-6.inline-flex.items-center.rounded-full.bg-amber-100.px-4.py-2.text-sm.font-medium.text-amber-800</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Sign In'])[1]/following::div[7]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Current:SeSotho•Native&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>dcb61c6a-9f58-4498-b543-b350053794d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-6 inline-flex items-center rounded-full bg-amber-100 px-4 py-2 text-sm font-medium text-amber-800</value>
+      <webElementGuid>816dadc7-2cc1-459a-a6d9-708712666b71</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Current:SeSotho•Native</value>
+      <webElementGuid>e7e326d2-b832-4c4c-8368-931726f57c2f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_5d4a9e __variable_5cfdac __variable_9a8899 antialiased&quot;]/div[@class=&quot;flex flex-col min-h-screen&quot;]/main[@class=&quot;flex-grow&quot;]/div[@class=&quot;flex flex-col min-h-screen bg-gray-50 relative&quot;]/main[@class=&quot;flex-grow pb-20&quot;]/section[@class=&quot;bg-gradient-to-b from-amber-50 to-white pt-24 pb-12 md:pb-16 lg:pb-20&quot;]/div[@class=&quot;mx-auto max-w-7xl px-4 sm:px-6 lg:px-8&quot;]/div[@class=&quot;text-center&quot;]/div[@class=&quot;mt-6 inline-flex items-center rounded-full bg-amber-100 px-4 py-2 text-sm font-medium text-amber-800&quot;]</value>
+      <webElementGuid>260744ed-f8af-4ffd-a30c-86539241da53</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sign In'])[1]/following::div[7]</value>
+      <webElementGuid>f6835b0e-13a5-4f01-83af-5f817e998153</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//section/div/div/div</value>
+      <webElementGuid>eec2eec6-e09c-4aaf-9d23-f79698273864</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Current:SeSotho•Native' or . = 'Current:SeSotho•Native')]</value>
+      <webElementGuid>c2908c4e-9ae1-4095-bdef-8ebca65f9108</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

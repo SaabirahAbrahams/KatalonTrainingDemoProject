@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test Case - Verify that the user can change languages&#xd;
+Given that a user is on the Afrilexon page&#xd;
+When the user select a language on the Language filter dropdown &#xd;
+Verify that the &quot;Current: Language&quot; matches the newly selected language on the language dropdown filter</description>
+   <name>Changing_language_isiZulu</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>381c0917-a377-499f-b607-9fc0447dcc35</testCaseGuid>
+</TestCaseEntity>

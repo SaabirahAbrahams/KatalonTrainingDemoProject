@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>CurrentAfrikaansNative</name>
+   <tag></tag>
+   <elementGuidId>f1f67d05-84d5-4680-b898-d025ddc4a84b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'Current:Afrikaans•Native' or . = 'Current:Afrikaans•Native')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.mt-6.inline-flex.items-center.rounded-full.bg-amber-100.px-4.py-2.text-sm.font-medium.text-amber-800</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Sign In'])[1]/following::div[7]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Current:Afrikaans•Native&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>1f0f603d-e52d-44ee-b8cd-5a99616c36e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mt-6 inline-flex items-center rounded-full bg-amber-100 px-4 py-2 text-sm font-medium text-amber-800</value>
+      <webElementGuid>dc8a4f9f-790d-4f34-9986-c62d8ee9c5f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Current:Afrikaans•Native</value>
+      <webElementGuid>84b408ab-2534-49c1-a77d-9ded9fe79441</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_5d4a9e __variable_5cfdac __variable_9a8899 antialiased&quot;]/div[@class=&quot;flex flex-col min-h-screen&quot;]/main[@class=&quot;flex-grow&quot;]/div[@class=&quot;flex flex-col min-h-screen bg-gray-50 relative&quot;]/main[@class=&quot;flex-grow pb-20&quot;]/section[@class=&quot;bg-gradient-to-b from-amber-50 to-white pt-24 pb-12 md:pb-16 lg:pb-20&quot;]/div[@class=&quot;mx-auto max-w-7xl px-4 sm:px-6 lg:px-8&quot;]/div[@class=&quot;text-center&quot;]/div[@class=&quot;mt-6 inline-flex items-center rounded-full bg-amber-100 px-4 py-2 text-sm font-medium text-amber-800&quot;]</value>
+      <webElementGuid>dc75c28f-b0cf-4e69-ac71-c8c6f2145c31</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sign In'])[1]/following::div[7]</value>
+      <webElementGuid>92a82cf5-fbf0-49d2-beb2-7f712cb2463a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//section/div/div/div</value>
+      <webElementGuid>461f63af-669d-4c4b-9831-b476799e3c03</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Current:Afrikaans•Native' or . = 'Current:Afrikaans•Native')]</value>
+      <webElementGuid>1186f1f8-9b0d-4f5a-97f6-d994e6f24c29</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
