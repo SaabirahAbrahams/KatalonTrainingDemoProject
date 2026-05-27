@@ -37,5 +37,3 @@ WebUI.click(findTestObject('language_dropdown_arrow'))
 
 WebUI.click(findTestObject('IsiXhosa/isiXhosa_option'))
 
-WebUI.closeBrowser()
-
